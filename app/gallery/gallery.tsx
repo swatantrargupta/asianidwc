@@ -81,7 +81,6 @@ export default function Gallery({ initialCategory }: { initialCategory?: string 
             </button>
           ))}
         </div>
-        <a className="gallery-team-link" href="/gallery/admin">Team gallery access <span aria-hidden="true">↗</span></a>
       </section>
       {loadError && <p className="gallery-error" role="status">{loadError}</p>}
       {projects.length ? (

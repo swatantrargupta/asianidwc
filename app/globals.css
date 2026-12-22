@@ -148,8 +148,6 @@ h1 em, h2 em { color: var(--clay); font-weight: 400; }
 .filter-button { min-height: 34px; padding: 0 15px; border: 1px solid transparent; border-radius: 20px; background: transparent; color: #70746a; font-size: 10px; cursor: pointer; transition: background .2s ease, color .2s ease, border .2s ease; }
 .filter-button:hover { border-color: #c7dfe5; background: #f5fafb; }
 .filter-button.active { background: var(--forest); color: white; box-shadow: 0 4px 13px rgba(23,57,87,.14); }
-.gallery-team-link { flex-shrink: 0; color: #72766d; font-size: 10px; }
-.gallery-team-link span { margin-left: 5px; color: var(--clay); }
 .gallery-grid { padding: 33px 7.2% 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 20px; }
 .gallery-card { min-width: 0; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; }
 .gallery-image { position: relative; min-height: 245px; display: block; border-radius: 13px; background-color: #e6edf0; background-position: center; background-size: cover; overflow: hidden; transition: box-shadow .2s ease, filter .2s ease; }

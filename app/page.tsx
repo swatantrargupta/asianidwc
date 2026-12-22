@@ -88,7 +88,7 @@ export default function Home() {
         <div className="section-heading">
           <div>
             <span className="eyebrow">A GOOD PLACE TO START</span>
-            <h2>Everything your home needs.<br /><em>All under one roof.</em></h2>
+            <h2>Everything your home, office or site needs.<br /><em>All under one roof.</em></h2>
           </div>
           <p>
             No juggling contractors or crossed wires. Just one experienced team,
