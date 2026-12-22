@@ -44,4 +44,4 @@ You can check the production build locally with `npm run build` and serve it wit
 
 ## Before launch
 
-The email and telephone details are configured in `src/lib/contact.ts`. Before launch, replace the example portfolio imagery and provide your actual service locations and business details.
+The supplied, cropped company logo is stored in `public/asian-idwc-logo.png`. The email, telephone and WhatsApp details are configured in `src/lib/contact.ts`. Use `/contact` for the enquiry form, which opens WhatsApp with a pre-filled message for visitors to review and send. Email and call links are also available there. Before launch, replace the example portfolio imagery and provide your actual service locations and business details.

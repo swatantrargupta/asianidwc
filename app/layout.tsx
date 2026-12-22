@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   CONTACT_EMAIL,
   CONTACT_PHONE,
@@ -26,11 +27,13 @@ export const metadata: Metadata = {
 function BrandMark() {
   return (
     <Link aria-label="ASIAN IDWC home" className="brand" href="/">
-      <span className="brand-mark">A<span>.</span></span>
-      <span className="brand-name">
-        ASIAN <strong>IDWC</strong>
-        <small>INTERIORS · DESIGN · BUILD</small>
-      </span>
+      <Image
+        alt=""
+        className="brand-image"
+        height={350}
+        src="/asian-idwc-logo.png"
+        width={1082}
+      />
     </Link>
   );
 }
@@ -51,9 +54,9 @@ function Header() {
             <Link href="/#approach">Our approach</Link>
             <Link href="/#about">About us</Link>
           </nav>
-          <a className="button button-dark header-cta" href={`mailto:${CONTACT_EMAIL}`}>
+          <Link className="button button-dark header-cta" href="/contact">
             Get in touch <span aria-hidden="true">↗</span>
-          </a>
+          </Link>
           <a aria-label="Call ASIAN IDWC" className="mobile-call" href={`tel:${CONTACT_PHONE_HREF}`}>
             Call us
           </a>
@@ -64,7 +67,7 @@ function Header() {
               <Link href="/gallery">Our work</Link>
               <Link href="/#approach">Our approach</Link>
               <Link href="/#about">About us</Link>
-              <a href={`mailto:${CONTACT_EMAIL}`}>Get in touch ↗</a>
+              <Link href="/contact">Get in touch ↗</Link>
             </nav>
           </details>
         </div>
@@ -114,7 +117,7 @@ export default function RootLayout({
   children: ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-scroll-behavior="smooth">
       <body id="top">
         <Header />
         <main>{children}</main>

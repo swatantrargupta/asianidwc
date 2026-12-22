@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { collection, onSnapshot, orderBy, query } from "firebase/firestore";
 import { firebaseServices } from "@/src/lib/firebase";
-import { CONTACT_EMAIL } from "@/src/lib/contact";
+import Link from "next/link";
 import {
   featuredProjects,
   type Project,
@@ -137,7 +137,7 @@ export default function Gallery({ initialCategory }: { initialCategory?: string 
               <span className="eyebrow">{selectedProject.category} · {selectedProject.location}</span>
               <h2 id="project-modal-title">{selectedProject.title}</h2>
               <p>{selectedProject.description}</p>
-              <a className="text-link" href={`mailto:${CONTACT_EMAIL}`}>Talk to us about a project <span aria-hidden="true">↗</span></a>
+              <Link className="text-link" href="/contact">Talk to us about a project <span aria-hidden="true">↗</span></Link>
             </div>
           </section>
         </div>

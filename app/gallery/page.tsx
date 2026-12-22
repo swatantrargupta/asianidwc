@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CONTACT_EMAIL } from "@/src/lib/contact";
 import Gallery from "./gallery";
 
 export const metadata: Metadata = {
@@ -35,7 +34,7 @@ export default async function GalleryPage({
       <section className="gallery-cta">
         <span className="eyebrow eyebrow-light">PICTURING SOMETHING OF YOUR OWN?</span>
         <h2>Let&apos;s make it <em>happen.</em></h2>
-        <a className="button button-light" href={`mailto:${CONTACT_EMAIL}`}>Tell us about your project <span aria-hidden="true">↗</span></a>
+        <Link className="button button-light" href="/contact">Tell us about your project <span aria-hidden="true">↗</span></Link>
       </section>
     </>
   );

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { CONTACT_EMAIL } from "@/src/lib/contact";
 import { featuredProjects } from "@/src/lib/projects";
 
 const services = [
@@ -55,9 +54,6 @@ export default function Home() {
             One good team to help you make a home you love.
           </p>
           <div className="hero-actions">
-            <a className="button button-dark" href={`mailto:${CONTACT_EMAIL}`}>
-              Start a conversation <Arrow />
-            </a>
             <Link className="text-link" href="/gallery">
               See what we do <Arrow />
             </Link>
@@ -182,9 +178,9 @@ export default function Home() {
           <h2>Have a home project<br />on your <em>mind?</em></h2>
           <p>Tell us a little about it. We&apos;d love to hear what you&apos;re dreaming up.</p>
         </div>
-        <a className="button button-light" href={`mailto:${CONTACT_EMAIL}`}>
+        <Link className="button button-light" href="/contact">
           Let&apos;s talk about it <Arrow />
-        </a>
+        </Link>
       </section>
     </>
   );
