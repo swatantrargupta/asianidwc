@@ -1,0 +1,17 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isGalleryAdmin() {
+      return request.auth != null
+        && request.auth.token.email == "replace-with-your-admin-email";
+    }
+
+    match /portfolio/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if isGalleryAdmin()
+        && (request.resource == null
+          || (request.resource.size < 10 * 1024 * 1024
+            && request.resource.contentType.matches('image/(jpeg|png|webp|avif)')));
+    }
+  }
+}

@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isGalleryAdmin() {
+      return request.auth != null
+        && request.auth.token.email == "replace-with-your-admin-email";
+    }
+
+    match /projects/{projectId} {
+      allow read: if true;
+      allow create: if isGalleryAdmin()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0
+        && request.resource.data.category in [
+          "Interiors", "Waterproofing", "Construction", "Renovation"
+        ]
+        && request.resource.data.image is string
+        && request.resource.data.imagePath is string;
+      allow delete: if isGalleryAdmin();
+      allow update: if false;
+    }
+  }
+}
