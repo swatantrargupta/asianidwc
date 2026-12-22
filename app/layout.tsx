@@ -40,12 +40,7 @@ function BrandMark() {
 
 function Header() {
   return (
-    <>
-      <div className="announcement">
-        <span>Thoughtfully made spaces. Expertly protected homes.</span>
-        <a href={`tel:${CONTACT_PHONE_HREF}`}>Let&apos;s talk <span aria-hidden="true">↗</span></a>
-      </div>
-      <header className="site-header">
+    <header className="site-header">
         <div className="header-inner">
           <BrandMark />
           <nav aria-label="Main navigation" className="main-nav">
@@ -71,8 +66,7 @@ function Header() {
             </nav>
           </details>
         </div>
-      </header>
-    </>
+    </header>
   );
 }
 
